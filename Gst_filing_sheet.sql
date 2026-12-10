@@ -33,3 +33,4 @@ update gst_filing_2026 set filing_agent='Babu S' where S_no=3;
 select*from gst_filing_2026;
 select filing_agent from gst_filing_2026;
 desc gst_filing_2026;
+select Sales_agent from gst_filing_2026;
